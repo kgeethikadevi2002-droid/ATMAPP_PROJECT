@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statements</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url('https://thumbs.dreamstime.com/b/keypad-numbers-function-buttons-shown-atm-located-bank-setting-used-customer-transactions-452096318.jpg');
+             background-size: cover;
+        }
+     </style>
+</head>
+<body>
+    <center>
+        <h1>Deposit Statements</h1>
+        <table>
+            <th>Amount</th><br>
+            <th>Time</th><br>
+            {% for i in deposit_userstatements %}
+            <tr>
+                <td>{{ i[0] }}</td><br>
+                <td>{{ i[1] }}</td><br>
+            <tr>
+                {% endfor %}
+            </tr>
+                </table>
+    </center>
+    <br><br>
+    <center>
+        <h1>Withdraw Statements</h1>
+        <table>
+            <th>Amount</th><br>
+            <th>Time</th><br>
+            {% for i in withdraw_userstatements %}
+            <tr>
+                <td>{{ i[0] }}</td><br>
+                <td>{{ i[1] }}</td><br>
+            </tr>
+            {% endfor %}
+        </table>
+</body>
+</html>
